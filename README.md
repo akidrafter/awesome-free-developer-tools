@@ -12,6 +12,9 @@
 - [GitHub Pages](https://pages.github.com/) - Host static websites directly from your repo.
 - [Vercel](https://vercel.com/) - Fast deployment for front-end frameworks.
 
+## CI/CD
+- [Zipline](https://zipline.fast/) - Linux runners for GitHub Actions with 12,000 free vCPU-minutes per month.
+
 ## Contributing
 We welcome additions! Please submit a Pull Request to add your favorite free developer tool.
 
